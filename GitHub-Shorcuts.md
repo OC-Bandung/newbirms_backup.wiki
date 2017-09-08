@@ -1,0 +1,2 @@
+- git pull origin master (get the updates)
+- git push origin master (push the changes)
